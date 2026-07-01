@@ -1,0 +1,8 @@
+# C++ build output
+cpp-engine/investigate
+cpp-engine/*.o
+cpp-engine/reports/*.txt
+
+# OS/editor cruft
+.DS_Store
+*.swp
